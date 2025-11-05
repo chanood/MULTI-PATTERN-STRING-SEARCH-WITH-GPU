@@ -1,0 +1,177 @@
+ %27%20OR%20 
+ ' OR '1'='1 
+ -0400] 
+ ../ 
+ ../../etc/passwd 
+ .aol.com 
+ .com 
+ .edu 
+ .gif 
+ .gov 
+ .html 
+ .jpg 
+ .mpg 
+ .net 
+ .prodigy.com 
+ .txt 
+ /facilities/ 
+ /history/apollo/ 
+ /images/ 
+ /ksc.html 
+ /shuttle/countdown/ 
+ /shuttle/missions/ 
+ /shuttle/resources/ 
+ 01/Aug/1995 
+ 200 
+ 302 
+ 304 
+ 404 
+ 500 
+ :00: 
+ :01: 
+ :02: 
+ ;cat /etc/passwd 
+ <script> 
+ Aug/1995 
+ DROP TABLE 
+ GET 
+ HEAD 
+ HTTP/1.0 
+ HTTP/1.1 
+ KSC 
+ NASA 
+ POST 
+ UNION SELECT 
+ apollo- 
+ cmd.exe 
+ inetnebr.com 
+ javascript: 
+ logo 
+ medium 
+ mission 
+ netcom.com 
+ patch 
+ proxy.aol.com 
+ small 
+ sts- 
+%27%20OR%20
+%27%20or%20
+' OR '1'='1
+' or '1'='1
+-0400]
+../
+../../ETC/PASSWD
+../../etc/passwd
+..\/
+..\/..\/etc\/passwd
+.AOL.COM
+.COM
+.EDU
+.GIF
+.GOV
+.HTML
+.JPG
+.MPG
+.NET
+.PRODIGY.COM
+.TXT
+.aol.com
+.com
+.edu
+.gif
+.gov
+.html
+.jpg
+.mpg
+.net
+.prodigy.com
+.txt
+/FACILITIES/
+/HISTORY/APOLLO/
+/IMAGES/
+/KSC.HTML
+/SHUTTLE/COUNTDOWN/
+/SHUTTLE/MISSIONS/
+/SHUTTLE/RESOURCES/
+/facilities/
+/history/apollo/
+/images/
+/ksc.html
+/shuttle/countdown/
+/shuttle/missions/
+/shuttle/resources/
+01/AUG/1995
+01/Aug/1995
+01/aug/1995
+01\/Aug\/1995
+200
+302
+304
+404
+500
+:00:
+:01:
+:02:
+;CAT /ETC/PASSWD
+;cat /etc/passwd
+;cat \/etc\/passwd
+<SCRIPT>
+<script>
+APOLLO-
+AUG/1995
+Aug/1995
+Aug\/1995
+CMD.EXE
+DROP TABLE
+GET
+HEAD
+HTTP/1.0
+HTTP/1.1
+HTTP\/1.0
+HTTP\/1.1
+INETNEBR.COM
+JAVASCRIPT:
+KSC
+LOGO
+MEDIUM
+MISSION
+NASA
+NETCOM.COM
+PATCH
+POST
+PROXY.AOL.COM
+SMALL
+STS-
+UNION SELECT
+\/facilities\/
+\/history\/apollo\/
+\/images\/
+\/ksc.html
+\/shuttle\/countdown\/
+\/shuttle\/missions\/
+\/shuttle\/resources\/
+_0400]
+apollo-
+apollo_
+aug/1995
+cmd.exe
+drop table
+get
+head
+http/1.0
+http/1.1
+inetnebr.com
+javascript:
+ksc
+logo
+medium
+mission
+nasa
+netcom.com
+patch
+post
+proxy.aol.com
+small
+sts-
+sts_
+union select

@@ -1,3 +1,4 @@
 *.exp
 *.exe
 *.lib
+/.vscode
